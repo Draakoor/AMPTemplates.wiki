@@ -1,7 +1,7 @@
 What it does:
 - automatically installs and updates cod4mwr multiplayer via steamcmd
 - downloads auto_bots.gsc script and installs it
---downloads server.cfg and puts it in the correct place
+- downloads server.cfg and puts it in the correct place
 - automatically install h1-mod or hmw-mod and updates it on boot automatically
 - monitoring the gameserver and do autorestart on crash.
 
