@@ -1,17 +1,17 @@
 What it does:
-automatically installs and updates cod4mwr multiplayer via steamcmd
-downloads auto_bots.gsc script and installs it
-downloads server.cfg and puts it in the correct place
-automatically install h1-mod or hmw-mod and updates it on boot automatically
-monitoring the gameserver and do autorestart on crash.
+- automatically installs and updates cod4mwr multiplayer via steamcmd
+- downloads auto_bots.gsc script and installs it
+--downloads server.cfg and puts it in the correct place
+- automatically install h1-mod or hmw-mod and updates it on boot automatically
+- monitoring the gameserver and do autorestart on crash.
 
-GOOD TO KNOW:
-**IF YOU ARE INSTALLING IT ON WINDOWS SERVER, YOU NEED TO CREATE A ADMINISTRATOR ACCOUNT, IT WILL NOT WORK WITH THE BUILT IN ADMIN**
+GOOD TO KNOW:  
+**IF YOU ARE INSTALLING IT ON WINDOWS SERVER, YOU NEED TO CREATE A ADMINISTRATOR ACCOUNT, IT WILL NOT WORK WITH THE BUILT IN ADMIN**  
 
-Plans for the future:
-maybe add linux support
-
-
+Plans for the future:  
+maybe add linux support  
+  
+  
 Requirments: 
 - A windows machine (virtual machine or bare metal with windows 10/11, windows server 2016 or newer core or with gui)
 - Own a amp license (https://cubecoders.com/AMP the 10$ version is for most users enough)
