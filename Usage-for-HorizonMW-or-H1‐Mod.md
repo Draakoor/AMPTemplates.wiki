@@ -10,6 +10,7 @@ GOOD TO KNOW:
 
 Plans for the future:  
 maybe add linux support  
+open pull request to be merged into official templates
   
   
 Requirments: 
