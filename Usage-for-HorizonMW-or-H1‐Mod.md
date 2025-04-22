@@ -20,7 +20,7 @@ Requirments:
 Installation steps:
 1. install amp with git and python (git and python musst be added to path/enviroment variables, so it is runable in cli with python/git)
 2. add the templates to amp
- - on the main instance go to configuration => instance deployment => instance management => add Draakoor/AMPTemplates:dev to Configuration Repositories
+ - on the main instance go to configuration => instance deployment => instance management => add **Draakoor/AMPTemplates:dev** to Configuration Repositories
 ![image](https://github.com/user-attachments/assets/e1459630-3cd0-4046-add9-284438502770)
 3. go instances
 4. create instance
