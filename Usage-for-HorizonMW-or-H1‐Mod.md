@@ -32,7 +32,10 @@ Installation steps:
 8. go to configuration then security and privacy and enable allow user-defined passwords
 ![image](https://github.com/user-attachments/assets/cb10774e-3f2d-4cbd-9611-c4038a440358)
 9. go to configuration then security and privacy then generic config enter your admin password there and click safe.
+![image](https://github.com/user-attachments/assets/38604e9c-9cdd-4ff5-8901-3a9de267ae05)
 10. add adminpassword to your iw4madmin instance as well the log path
+![image](https://github.com/user-attachments/assets/2c8478b6-45f9-44f5-88da-799ded106833)
+
 11. if you run hmw on windows and everything else on linux you can run the python runner instance for the iw4madmin gamelog server with the python runner.
 ![image](https://github.com/user-attachments/assets/7deec9c0-9d94-4d18-8f8d-9a9c70a93f24)
 
