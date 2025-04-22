@@ -41,3 +41,6 @@ Installation steps:
 
 ![image](https://github.com/user-attachments/assets/d75f4543-394e-405e-8bf6-bcc3bd853f8e)
 
+12. Run iw4madmin with the dotnet runner if needed
+![image](https://github.com/user-attachments/assets/f89f1ee9-2ad1-4c04-9a4a-d0191ebf2ec3)
+
