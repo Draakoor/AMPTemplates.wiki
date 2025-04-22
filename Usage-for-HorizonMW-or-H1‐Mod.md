@@ -10,7 +10,8 @@ GOOD TO KNOW:
 
 Plans for the future:  
 maybe add linux support  
-open pull request to be merged into official templates
+open pull request to be merged into official templates  
+make a extra template for hosting multiple servers with shared game files
   
   
 Requirments: 
