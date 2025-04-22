@@ -1,0 +1,25 @@
+Requirments: 
+- Own a amp license (https://cubecoders.com/AMP)
+- Own call of duty 4 modern warfare remasterd on steam
+
+Installation steps:
+1. install amp with git and python (git and python musst be added to path/enviroment variables, so it is runable from cmd)
+2. add the templates to amp
+ - on the main instance go to configuration => instance deployment => instance management => add Draakoor/AMPTemplates:dev to Configuration Repositories
+![image](https://github.com/user-attachments/assets/e1459630-3cd0-4046-add9-284438502770)
+3. go instances
+4. create instance
+5. select the template you want
+![image](https://github.com/user-attachments/assets/296b481c-1f9f-4601-883c-c214c4b3a877)
+6. install the server, you will be asked for steam credentials
+7. setup your server under instance => hmw or h1mod instance => configuration => COD 4 MW Remasterd / HorizonMW
+![image](https://github.com/user-attachments/assets/1df251d6-0382-42dc-bc95-e735c4574c27)
+8. go to configuration then security and privacy and enable allow user-defined passwords
+![image](https://github.com/user-attachments/assets/cb10774e-3f2d-4cbd-9611-c4038a440358)
+9. go to configuration then security and privacy then generic config enter your admin password there and click safe.
+10. add adminpassword to your iw4madmin instance as well the log path
+11. if you run hmw on windows and everything else on linux you can run the python runner instance for the iw4madmin gamelog server with the python runner.
+![image](https://github.com/user-attachments/assets/7deec9c0-9d94-4d18-8f8d-9a9c70a93f24)
+
+![image](https://github.com/user-attachments/assets/d75f4543-394e-405e-8bf6-bcc3bd853f8e)
+
