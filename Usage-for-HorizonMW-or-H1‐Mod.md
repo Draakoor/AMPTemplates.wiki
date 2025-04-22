@@ -36,7 +36,7 @@ Installation steps:
 10. add adminpassword to your iw4madmin instance as well the log path
 ![image](https://github.com/user-attachments/assets/2c8478b6-45f9-44f5-88da-799ded106833)
 
-11. if you run hmw on windows and everything else on linux you can run the python runner instance for the iw4madmin gamelog server with the python runner.
+11. if you run hmw on windows and everything else on linux (like me :D) you can run the python runner instance with the iw4madmin gamelog server 
 ![image](https://github.com/user-attachments/assets/7deec9c0-9d94-4d18-8f8d-9a9c70a93f24)
 
 ![image](https://github.com/user-attachments/assets/d75f4543-394e-405e-8bf6-bcc3bd853f8e)
