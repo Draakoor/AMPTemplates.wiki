@@ -18,6 +18,8 @@ Requirments:
 - A windows machine (virtual machine or bare metal with windows 10/11, windows server 2016 or newer core or with gui)
 - Own a amp license (https://cubecoders.com/AMP the 10$ version is for most users enough)
 - Own call of duty 4 modern warfare remasterd on steam (https://store.steampowered.com/agecheck/app/393080/)
+- python (https://www.python.org/downloads/)
+- git for windows (https://git-scm.com/downloads)
 
 Installation steps:
 1. install amp with git and python (git and python musst be added to path/enviroment variables, so it is runable in cli with python/git)
