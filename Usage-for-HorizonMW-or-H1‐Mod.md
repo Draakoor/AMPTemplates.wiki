@@ -9,9 +9,9 @@ GOOD TO KNOW:
 **IF YOU ARE INSTALLING IT ON WINDOWS SERVER, YOU NEED TO CREATE A ADMINISTRATOR ACCOUNT, IT WILL NOT WORK WITH THE BUILT IN ADMIN (ALSO MENTIONED BY AMP DOCS)**  
 
 Plans for the future:  
-maybe add linux support  
-open pull request to be merged into official templates  
-make a extra template for hosting multiple servers with shared game files
+- maybe add linux support  
+- <strike>open pull request to be merged into official templates  </strike> waiting for merge
+- <strike> make a extra template for hosting multiple servers with shared game files </strike> not possible I guess fs_basepath and fs_homepath are write protected or not usable
   
   
 Requirments: 
