@@ -21,6 +21,7 @@ Requirments:
 - python (https://www.python.org/downloads/)
 - git for windows (https://git-scm.com/downloads)
 - ~~install steam client (https://store.steampowered.com/about/) and run it once~~ not needed anymore, add a regkey as update stage
+- install python module requests system wide as admin (pip install requests)
 
 Installation steps:
 1. install amp with git and python (git and python musst be added to path/enviroment variables, so it is runable in cli with python/git)
